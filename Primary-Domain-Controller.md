@@ -32,7 +32,6 @@ N/A
 Primary Domain Controller
 
 ### DNS Name
-
 dc1.lockett.vesp
 
 ### Domain Joined
