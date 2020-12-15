@@ -7,6 +7,16 @@
 
 
 ## Detailed Info
+# Primary Domain Controller
+
+## General Info
+### File
+
+### Integrity Data
+
+### External References
+
+## Detailed Info
 
 ### Black Cell Notes
 N/A
@@ -31,17 +41,17 @@ N/A
 ### Red Cell Notes
 N/A
 ### Services
-DHCP
+"DHCP
 NTP
 DNS
 AD
 SMB
 Work Folders
-MS ATA Lightweight Gateway
+MS ATA Lightweight Gateway"
 ### Subnet
 mp-services
 ### Web Access
 N/A
 ### White Cell Notes
-GPO Configuration Pushed to Domain Joined Devices
-REF_A - Domain Credentials
+"GPO Configuration Pushed to Domain Joined Devices
+REF_A - Domain Credentials"
