@@ -1,12 +1,3 @@
-## General Info
-### File
-
-### Integrity Data
-
-### External References
-
-
-## Detailed Info
 # Primary Domain Controller
 
 ## General Info
@@ -21,9 +12,7 @@
 ### Black Cell Notes
 N/A
 ### Blue Cell Notes
-Running MS ATA Light 
-
-Gateway
+Running MS ATA Light Gateway
 ### Bugs
 N/A
 ### Description
@@ -49,8 +38,7 @@ DNS
 AD
 SMB
 Work Folders
-MS ATA Lightweight 
-Gateway"
+MS ATA Lightweight Gateway"
 ### Subnet
 mp-services
 ### Web Access
