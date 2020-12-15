@@ -294,7 +294,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -312,7 +312,7 @@ MX protocols allowed from Ext to Int
 
 ### Red Cell Notes
 
-Full Trust Ext -] DMZ and DMZ -] Int
+Full Trust Ext -} DMZ and DMZ -} Int
 
 ### Black Cell Notes
 
@@ -590,7 +590,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -672,7 +672,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -1104,7 +1104,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -1248,7 +1248,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -1392,7 +1392,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -1536,7 +1536,7 @@ N/A
 
 ### Web Access
 
-http://[IP]:8000
+http://{IP}:8000
 
 ### Bugs
 
@@ -1612,7 +1612,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -1900,7 +1900,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -2056,7 +2056,7 @@ N/A
 
 ### Web Access
 
-http://[IP]:8080
+http://{IP}:8080
 
 ### Bugs
 
@@ -2234,9 +2234,9 @@ Simulation File:
 
 /scada-run/simulation/model
 
-[Run Server]
+{Run Server}
 
-[Start]
+{Start}
 
 ### Red Cell Notes
 
@@ -2376,7 +2376,7 @@ N/A
 
 ### Web Access
 
-https://[IP]:4848
+https://{IP}:4848
 
 ### Bugs
 
@@ -2454,7 +2454,7 @@ N/A
 
 ### Web Access
 
-http://[IP]/payroll_app.php
+http://{IP}/payroll_app.php
 
 ### Bugs
 
@@ -2474,7 +2474,7 @@ Payroll Server
 
 ### Red Cell Notes
 
-Vulnerability: SQL Injection on http://[IP/Hostname]/payroll_app.php
+Vulnerability: SQL Injection on http://{IP/Hostname}/payroll_app.php
 
 Issue: 
 
@@ -2604,7 +2604,7 @@ N/A
 
 ### Web Access
 
-https://[IP]:10000
+https://{IP}:10000
 
 ### Bugs
 
@@ -3258,7 +3258,7 @@ tap-arkime.sh
 
 ### Web Access
 
-http:[IP]:8009
+http:{IP}:8009
 
 ### Bugs
 
@@ -3690,7 +3690,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -4056,7 +4056,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -4416,7 +4416,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -4574,7 +4574,7 @@ No
 
 ### Web Access
 
-https://[192 Net IP]
+https://{192 Net IP}
 
 ### Bugs
 
@@ -5164,7 +5164,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -5488,7 +5488,7 @@ tap-seconion01.sh
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
@@ -5718,7 +5718,7 @@ N/A
 
 ### Web Access
 
-https://[IP]
+https://{IP}
 
 ### Bugs
 
