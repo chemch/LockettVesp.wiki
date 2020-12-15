@@ -12,7 +12,7 @@ N/A
 
 ### Blue Cell Notes
 
-Running MS ATA Light Gateway
+N/A
 
 ### Bugs
 
@@ -20,27 +20,35 @@ N/A
 
 ### Description
 
-Primary Domain Controller
+Core Router
 
 ### DNS Name
 
-dc1.lockett.vesp
+core-rtr.lockett.vesp
 
 ### Domain Joined
 
-Yes
+No
 
 ### Interfaces
 
-10.1.1.10/24
+10.1.11.2/24
+
+10.1.1.1/24
+
+10.1.2.1/24
+
+10.1.3.1/24
+
+10.1.4.1/24
 
 ### PVE ID
 
-100
+101
 
 ### PVE Name
 
-dc01
+core-rtr
 
 ### PVE Scripts
 
@@ -52,23 +60,19 @@ N/A
 
 ### Services
 
-DHCP
-
-NTP
-
-DNS
-
-AD
-
-SMB
-
-Work Folders
-
-MS ATA Lightweight Gateway
+N/A
 
 ### Subnet
 
 mp-services
+
+mp-users
+
+mp-core-internal
+
+mp-core-scada
+
+blue-primary
 
 ### Web Access
 
@@ -76,6 +80,5 @@ N/A
 
 ### White Cell Notes
 
-GPO Configuration Pushed to Domain Joined Devices
+Static Routes Configured
 
-REF_A - Domain Credentials
