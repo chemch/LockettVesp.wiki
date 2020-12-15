@@ -21,7 +21,9 @@
 ### Black Cell Notes
 N/A
 ### Blue Cell Notes
-Running MS ATA Light Gateway
+Running MS ATA Light 
+
+Gateway
 ### Bugs
 N/A
 ### Description
