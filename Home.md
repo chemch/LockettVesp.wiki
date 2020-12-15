@@ -1,5 +1,5 @@
 LockettVesp Github Wiki
 
 Here you will find references to the following:
-* Sorties --> List of sorties you can sign up via the [LockettVesp Portal](https://www.dropbox.com/home/LockettVesp)
-* VM & Container Inventory --> Record of all the virtual objects available in the range
+* **[Sortie List](https://github.com/chemch/LockettVesp/wiki/Sorties)** -- List of sorties you can sign up via the [LockettVesp Portal](https://www.dropbox.com/home/LockettVesp)
+* **[VM & Container Inventory](https://github.com/chemch/LockettVesp/wiki/Inventory)** --> Record of all the virtual objects available in the range
